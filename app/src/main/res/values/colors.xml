@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pokedex_red">#DC0A2D</color>
+    <color name="pokedex_dark_red">#8B0000</color>
+    <color name="pokedex_screen_bg">#E0E0E0</color>
+    <color name="pokedex_screen_inner">#98CB98</color> <!-- Retro Gameboy green screen -->
+    <color name="pokedex_blue_button">#28AAFD</color>
+    <color name="pokedex_yellow_button">#FFCC00</color>
+    <color name="pokedex_green_button">#51AE5F</color>
+</resources>
